@@ -1,3 +1,5 @@
+[English](README_EN.md) | **Русский** | [Azərbaycan dili](README_AZ.md)
+
 <div align="center">
   <h1>🚀 Crypto Desktop Analyzer</h1>
   <p><em>Профессиональный десктоп-анализатор криптовалют для Windows</em></p>
