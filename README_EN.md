@@ -1,4 +1,4 @@
-**English** | [Русский](README.md) | [Azərbaycan dili](README_AZ.md)
+**English** · [Русский](README.md) · [Azərbaycan](README_AZ.md)
 
 <div align="center">
   <h1>🚀 Crypto Desktop Analyzer</h1>
